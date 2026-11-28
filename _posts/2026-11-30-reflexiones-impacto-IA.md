@@ -1,8 +1,8 @@
 ---
 layout: post
-title: 'Reflexiones sobre el impacto de la IA en el sector'
-description: ¿Qué ha cambiado? ¿Adopción de la IA actual? ¿Realmente somos más productos? ¿Cuáles son los riesgos? ¿Qué podemos plantear de cara al futuro?
-date: '2026-11-30T08:00:00Z'
+title: 'Sonar Connect 2026 (Madrid)'
+description: ¿Qué ha cambiado con la IA? ¿Adopción de la IA actual? ¿Realmente somos más productivos? ¿Cuáles son los riesgos? ¿Qué podemos plantear de cara al futuro?
+date: '2026-11-27T08:00:00Z'
 author: Antonio Calero
 categories:
 
