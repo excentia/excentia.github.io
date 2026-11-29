@@ -182,6 +182,21 @@ $(document).ready(function () {
     enhanceLegacyForms();
     initSmoothScroll();
 
+    var sonarVideo = document.querySelector("[data-sonar-video]");
+    if (sonarVideo && "IntersectionObserver" in window) {
+        var sonarVideoObserver = new window.IntersectionObserver(function (entries) {
+            if (entries[0].intersectionRatio >= 0.5) {
+                sonarVideoObserver.disconnect();
+                if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+                    sonarVideo.play().catch(function () {
+                        // Leave the video on its still frame if autoplay is blocked.
+                    });
+                }
+            }
+        }, { threshold: 0.5 });
+        sonarVideoObserver.observe(sonarVideo);
+    }
+
     if ($.fn.jqBootstrapValidation && $inputs.length) {
         $inputs.jqBootstrapValidation({
             preventSubmit: true,

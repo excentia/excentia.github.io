@@ -8,34 +8,69 @@ redirect_from:
 
 {% include header.html %}
 
-<section id="especialistas-agile-devops" class="text-center bg-white">
+<section id="especialistas-agile-devops" class="atlassian-context bg-white" aria-labelledby="atlassian-context-title">
   <div class="container">
     <div class="agile-devops-shell">
       <div class="row agile-devops-row">
         <div class="col-md-6 agile-devops-copy">
-          <span class="agile-devops-eyebrow">Atlassian y Sonar, mejor juntos</span>
-          <h2>Potencia tu equipo con IA, sin complicaciones</h2>
+          <h2 id="atlassian-context-title">Optimiza tus procesos con Atlassian y Rovo</h2>
           <p class="header-text text-left">
-            Trabaja de forma más inteligente usando la IA de Atlassian para tus procesos y la de Sonar para verificar tu código.
+            Da a tus equipos y a sus agentes de IA el mismo contexto para tomar decisiones mejor informadas y coordinar el trabajo con confianza.
           </p>
+          <h3>El contexto de tu trabajo, donde lo necesites</h3>
           <p class="header-text text-left">
-            En excentia ayudamos a las empresas a integrar soluciones de IA líderes, optimizando el trabajo diario, asegurando la calidad del software y reduciendo riesgos.
+            Con Teamwork Graph, Atlassian conecta las tareas de Jira, la documentación de Confluence y las conversaciones y repositorios de herramientas como Slack y GitHub. Así, las personas y los agentes pueden consultar la información que necesitan respetando los permisos de acceso.
           </p>
           <div class="agile-devops-actions">
             <a class="btn btn-primary btn-xl atlassian-background" href="/contacto">CONTÁCTANOS</a>
           </div>
         </div>
         <div class="col-md-6 agile-devops-media">
-          <div class="agile-devops-media-frame site-media-frame">
-            <img
-               src="/img/services/excentia-especialistas-en-devops-y-agile-en-espana-y-latinoamerica-1202x900.png" alt="Especialistas en desarrollo software y calidad de procesos en España y Latinoamerica">
-          </div>
-          <div class="agile-devops-note">
-            <strong>Unimos herramientas, procesos y equipos</strong>
-            <span>para mejorar colaboración, calidad del software y capacidad de entrega.</span>
+          <img class="atlassian-context-image" src="/img/atlassian-products/teamwork-graph-atlassian.png"
+               width="1680" height="1502" alt="Teamwork Graph conecta objetivos, conocimiento, trabajo y equipos">
+          <div class="atlassian-context-results">
+            <ul class="atlassian-context-metrics" role="list">
+              <li>
+                <strong>44<span class="atlassian-context-percent">&#8239;%</span></strong>
+                <span>mejores respuestas</span>
+              </li>
+              <li>
+                <strong>48<span class="atlassian-context-percent">&#8239;%</span></strong>
+                <span>menos tokens utilizados</span>
+              </li>
+            </ul>
+            <p class="atlassian-context-source">
+              <a href="https://www.atlassian.com/blog/ai-at-work/ai-strategy-context-graph">* según pruebas internas de Atlassian Teamwork Graph</a>
+            </p>
           </div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="verificacion-sonar" class="sonar-verification" aria-labelledby="sonar-verification-title">
+  <div class="container">
+    <div class="sonar-verification-layout">
+      <img class="sonar-verification-image" src="/img/sonarsource-products/acdc-hero-image.webp"
+           width="2160" height="2160" loading="lazy" alt="AC/DC, el ciclo de desarrollo centrado en agentes">
+      <div>
+        <h2 id="sonar-verification-title">El código abunda.<br>La confianza escasea.</h2>
+        <p class="header-text">
+          Sonar verifica cada cambio de forma independiente y con un enfoque de confianza cero.
+        </p>
+        <p class="header-text">
+          Aplica tus políticas de calidad y seguridad y despliega con confianza, sea cual sea el volumen de cambios y al ritmo de tus agentes.
+        </p>
+        <h3>Genera código fiable con el ciclo de desarrollo centrado en agentes</h3>
+        <div class="agile-devops-actions">
+          <a href="/contacto" class="btn btn-xl sonarsource-background">CONTÁCTANOS</a>
+        </div>
+      </div>
+      <video class="sonar-verification-video" width="1920" height="794" muted loop playsinline disablepictureinpicture
+             preload="metadata" aria-hidden="true" data-sonar-video>
+        <source src="/img/video/acdc-animation.mp4" type="video/mp4">
+      </video>
     </div>
   </div>
 </section>
@@ -145,7 +180,7 @@ redirect_from:
     <div class="row title">
       <h2>Nuestros Clientes</h2>
     </div>
-    <div class="row" style="margin-left: -40px; margin-right:-40px">
+    <div class="row customer-logos-row">
       <div class="col-md-12">
         <div class="block">
           <div id="customer-logos" class="owl-carousel">

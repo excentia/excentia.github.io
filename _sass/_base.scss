@@ -174,7 +174,7 @@ p {
 }
 
 #especialistas-agile-devops {
-  padding: 50px 0;
+  padding: 100px 0;
   background-color: #ffffff;
 }
 
@@ -251,6 +251,14 @@ p {
   margin-top: 28px;
 }
 
+#verificacion-sonar .agile-devops-actions {
+  margin-top: 28px;
+}
+
+#verificacion-sonar {
+  padding: 100px 0;
+}
+
 .site-media-frame {
   display: inline-block;
   width: 100%;
@@ -297,6 +305,185 @@ p {
   font-size: 1.12rem;
   line-height: 1.7;
   color: #475569;
+}
+
+#especialistas-agile-devops.atlassian-context .agile-devops-shell {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.atlassian-context .header-text {
+  margin: 12px 0 20px;
+  line-height: 1.65;
+}
+
+.atlassian-context .agile-devops-copy h3 {
+  margin-top: 60px;
+}
+
+.atlassian-context-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 24px;
+}
+
+.atlassian-context-results {
+  padding: 20px 16px 16px;
+  border-radius: 20px;
+  background: #eef4ff;
+  text-align: center;
+
+}
+
+.atlassian-context-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.atlassian-context-metrics strong {
+  display: block;
+  color: #0052cc;
+  font-size: clamp(6rem, 6.5vw, 6.8rem);
+  line-height: 1.2;
+}
+
+.atlassian-context-percent {
+  font-size: 0.55em;
+}
+
+.atlassian-context-metrics li > span {
+  display: block;
+  margin-top: 6px;
+  font-size: 1.4rem;
+  line-height: 1.4;
+}
+
+.atlassian-context-source {
+  margin: 14px 0 0;
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+.atlassian-context-source a {
+  color: #0052cc;
+  text-decoration: underline;
+}
+
+.sonar-verification-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 0 clamp(24px, 3.3vw, 38px);
+}
+
+@media (min-width: 992px) {
+  .sonar-verification-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(36px, 5vw, 72px);
+  }
+}
+
+.sonar-verification .header-text {
+  margin: 16px 0 24px;
+  line-height: 1.65;
+}
+
+.sonar-verification h3 {
+  margin: 0 0 20px;
+}
+
+.sonar-verification .btn {
+  max-width: 100%;
+  white-space: normal;
+}
+
+.sonar-verification-image,
+.sonar-verification-video {
+  --image-edge-fade: clamp(120px, 4vw, 132px);
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 132px;
+}
+
+.sonar-verification-video {
+  grid-column: 1 / -1;
+}
+
+@supports (mask-composite: intersect) {
+  .sonar-verification-image,
+  .sonar-verification-video {
+    mask-image:
+      linear-gradient(to right, transparent, #000 var(--image-edge-fade), #000 calc(100% - var(--image-edge-fade)), transparent),
+      linear-gradient(to bottom, transparent, #000 var(--image-edge-fade), #000 calc(100% - var(--image-edge-fade)), transparent);
+    mask-composite: intersect;
+  }
+}
+
+@media (max-width: 767px) {
+  #especialistas-agile-devops,
+  #verificacion-sonar {
+    padding: 52px 0;
+  }
+
+  #especialistas-agile-devops.atlassian-context .agile-devops-shell,
+  .sonar-verification-layout {
+    padding: 0 5px;
+  }
+
+  #especialistas-agile-devops.atlassian-context .agile-devops-copy {
+    padding-right: 15px;
+  }
+
+  .atlassian-context .agile-devops-copy h3 {
+    margin-top: 28px;
+  }
+
+  .atlassian-context .header-text,
+  .sonar-verification .header-text {
+    font-size: 1.7rem;
+    line-height: 1.6;
+  }
+
+  .atlassian-context-image {
+    max-width: 320px;
+  }
+
+  .atlassian-context-results {
+    padding: 16px 12px;
+  }
+
+  .atlassian-context-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .atlassian-context-metrics strong {
+    font-size: clamp(3.6rem, 12vw, 4.6rem);
+  }
+
+  .sonar-verification-layout {
+    gap: 24px;
+  }
+
+  .sonar-verification-image {
+    max-width: 300px;
+    justify-self: center;
+  }
+
+  .sonar-verification-image,
+  .sonar-verification-video {
+    --image-edge-fade: clamp(16px, 5vw, 24px);
+    border-radius: 24px;
+  }
 }
 
 #servicios {
@@ -2898,6 +3085,13 @@ img.center {
 #clientes {
   padding: 100px 0;
 }
+
+@media (min-width: 768px) {
+  #clientes .customer-logos-row {
+    margin-inline: -40px;
+  }
+}
+
 #clientes .block h2 {
   padding-top: 35px;
   line-height: 27px;
