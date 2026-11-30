@@ -171,7 +171,7 @@ No deberíamos necesitar un estándar de calidad para el código escrito por hum
 
 Si tenemos una política que establece que no podemos introducir nuevas vulnerabilidades, que debemos mantener determinados niveles de cobertura de pruebas o que el software debe superar unos controles antes de llegar a producción, esos controles deberían aplicarse siempre.
 
-Y aquí creo que tenemos una ventaja. Las organizaciones que llevan años trabajando con prácticas de <a href="https://www.excentia.es/clean-as-you-code-codigo-limpio-que-es-conceptos-basico" target=_blank>Clean as You Code</a>, <a href="https://www.excentia.es/vocabulario-clave-devops" target=_blank>integración continua</a>, <a href="https://www.excentia.es/que-es-un-quality-gate-sonarqube" target=_blank>Quality Gates</a> y <a href="https://www.excentia.es/Beneficios-de-adoptar-devops" target=_blank>DevSecOps</a> ya tienen una parte importante del camino recorrido.
+Y aquí creo que tenemos una ventaja. Las organizaciones que llevan años trabajando con prácticas de <a href="/clean-as-you-code-codigo-limpio-que-es-conceptos-basicos" target=_blank>Clean as You Code</a>, <a href="https://www.excentia.es/vocabulario-clave-devops" target=_blank>integración continua</a>, <a href="/que-es-un-quality-gate-sonarqube" target=_blank>Quality Gates</a> y <a href="https://www.excentia.es/Beneficios-de-adoptar-devops" target=_blank>DevSecOps</a> ya tienen una parte importante del camino recorrido.
 
 No necesitan reinventar completamente su proceso de desarrollo. Necesitan adaptar sus controles a un escenario donde el volumen de código y el grado de autonomía pueden ser mucho mayores.
 

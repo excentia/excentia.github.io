@@ -21,10 +21,6 @@ El informe <strong>State of Code Developer Survey Report 2026</strong>, publicad
 
 El estudio, realizado a <strong>1.149 profesionales del desarrollo de software</strong>, analiza cómo utilizan la inteligencia artificial, qué beneficios perciben y cuáles son los principales retos que encuentran en su trabajo diario.
 
-Desde excentia hemos preparado un resumen del <strong>informe State of Code 2026 de Sonar</strong>, con las claves para que puedas conocer los resultados y conclusiones del estudio.
-
-<a href="/pdf/sonar/whitepaper/state-code-developer-sonar-excentia-espanol.pdf" target="_blank"><strong>Consultar el informe State of Code 2026 en español (PDF)</strong></a>
-
 <h2>La IA ya forma parte del día a día de los desarrolladores</h2>
 
 La adopción de la inteligencia artificial en el desarrollo de software continúa creciendo. Según el informe State of Code Developer Survey Report 2026, <strong>el 72 % de los desarrolladores que han probado herramientas de programación con IA las utiliza diariamente</strong>.
@@ -119,3 +115,40 @@ En el documento encontrarás información sobre:
 También puedes consultar el <a href="https://www.sonarsource.com/resources/developer-survey-report-2026/" target="_blank" rel="noopener noreferrer">informe original de Sonar en inglés</a>.
 
 La inteligencia artificial está cambiando la forma de desarrollar software. El siguiente reto consiste en conseguir que todo ese código generado sea seguro, fiable y mantenible.
+
+Desde excentia hemos preparado un resumen del informe <strong>State of Code 2026 Developer Survey</strong>, con las claves para que puedas conocer los resultados y conclusiones del estudio. Si quieres consultarlo, puedes solicitarlo a través de este formulario: 
+
+
+<form action="https://formspree.io/f/xaygrdqg" method="POST" class="site-form">
+                      <div class="col-md-12 col-sm-12">
+                        <div class="row control-group site-form-row">
+                          <div class="form-group col-xs-12 floating-label-form-group controls site-form-field">
+                            <input type="text" name="name" class="form-control site-form-control" placeholder="Tu nombre" id="name" required data-validation-required-message="Por favor, escribe tu nombre.">
+                            <p class="help-block text-danger"></p>
+                          </div>
+                        </div>
+                        <div class="row control-group site-form-row">
+                          <div class="form-group col-xs-12 floating-label-form-group controls site-form-field">
+                            <input type="email" name="email" class="form-control site-form-control" placeholder="Correo electrónico" id="email" required data-validation-required-message="Por favor, escribe tu dirección de correo.">
+                            <p class="help-block text-danger"></p>
+                          </div>
+                        </div>
+                        <div>
+                          <input type="text" name="_gotcha" style="display:none"/>
+                        </div>
+                        <div>
+                        <input type="hidden" name="_subject" value="Informe State of Code Developers 2026"/>
+                        </div>
+                        <div class="row control-group site-form-row">
+                          <div class="form-group col-xs-12 floating-label-form-group controls site-form-field">
+                            <p><strong>excentia</strong> se compromete a respetar tu privacidad y solo usaremos tu información para proporcionar productos, servicios y contenido que pueda ser de interés para ti.</p>
+                            <input type="checkbox" name="agreement" class="form-check-input" id="agreement" value="accept" required data-validation-required-message="Por favor, lee y acepta la política de privacidad y los términos y condiciones">
+                            <label class="form-check-label" for="agreement">He leído y acepto la <a href="https://www.excentia.es/privacy" target="_blank">política de privacidad</a> y los <a href="https://www.excentia.es/pdf/excentia-terms-and-conditions.pdf" target="_blank">términos y condiciones</a></label>
+                          </div>
+                        </div>
+                        <div id="success"></div>
+                        <div class="block">
+                          <button type="submit" class="btn btn-warning btn-xl site-form-submit">SOLICITAR</button>
+                        </div>
+                      </div>
+                    </form>
