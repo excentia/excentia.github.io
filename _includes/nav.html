@@ -74,8 +74,28 @@
               <li><a class="site-navbar-dropdown-link" href="/guias-sonarqube">Recursos</a></li>
             </ul>
           </li>
-          <li class="site-navbar-item">
-            <a class="site-navbar-link" href="/apps-atlassian-marketplace">Apps</a>
+          <li class="site-navbar-item site-navbar-item--dropdown site-navbar-item--apps" data-site-dropdown>
+            <button
+              class="site-navbar-link site-navbar-link--toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="site-navbar-apps-es"
+              data-site-dropdown-toggle>
+              Apps
+              <span class="site-navbar-caret" aria-hidden="true"></span>
+            </button>
+            <ul class="site-navbar-dropdown" id="site-navbar-apps-es" role="list">
+              <li><a class="site-navbar-dropdown-link" href="/apps-atlassian-marketplace">Todas las aplicaciones</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/sonarqube-connector-jira">SonarQube Connector for Jira</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/sonarqube-connector-confluence">SonarQube Connector for Confluence</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/sonarqube-connector-bitbucket">SonarQube Connector for Bitbucket</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/issue-picker-for-jira-cloud">Issue Picker Custom Field Type for Jira Cloud</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/team-contribution-jira-cloud">Team Contribution for Jira Cloud</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/dependency-track-connector-jira">Dependency Track Connector for Jira</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/workday-control">WorkDay Control for Jira</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/pmo-assessment-and-reports">PMO Assessment and Reports for Jira</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/traceabilityx">TraceabilityX for Jira</a></li>
+            </ul>
           </li>
           <li class="site-navbar-item">
             <a class="site-navbar-link" href="/blog">Blog</a>

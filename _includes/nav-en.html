@@ -69,8 +69,28 @@
               <li><a class="site-navbar-dropdown-link" href="/en/sonarsource#servicios">Services</a></li>
             </ul>
           </li>
-          <li class="site-navbar-item">
-            <a class="site-navbar-link" href="/en/apps-atlassian-marketplace">Apps</a>
+          <li class="site-navbar-item site-navbar-item--dropdown site-navbar-item--apps" data-site-dropdown>
+            <button
+              class="site-navbar-link site-navbar-link--toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="site-navbar-apps-en"
+              data-site-dropdown-toggle>
+              Apps
+              <span class="site-navbar-caret" aria-hidden="true"></span>
+            </button>
+            <ul class="site-navbar-dropdown" id="site-navbar-apps-en" role="list">
+              <li><a class="site-navbar-dropdown-link" href="/en/apps-atlassian-marketplace">All apps</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/en/sonarqube-connector-jira">SonarQube Connector for Jira</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/en/sonarqube-connector-confluence">SonarQube Connector for Confluence</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/en/sonarqube-connector-bitbucket">SonarQube Connector for Bitbucket</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/en/issue-picker-for-jira-cloud">Issue Picker Custom Field Type for Jira Cloud</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/en/dependency-track-connector-jira">Dependency Track Connector for Jira</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/en/workday-control">WorkDay Control for Jira</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/en/team-contribution-jira-cloud">Team Contribution for Jira Cloud</a></li>
+              <li><a class="site-navbar-dropdown-link" href="https://marketplace.atlassian.com/apps/1228554/pmo-assessment-and-reports-for-jira">PMO Assessments and Reports for Jira</a></li>
+              <li><a class="site-navbar-dropdown-link" href="/en/traceabilityx">TraceabilityX for Jira</a></li>
+            </ul>
           </li>
           <li class="site-navbar-item">
             <a class="site-navbar-link" href="/en/blog">Blog</a>
