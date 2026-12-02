@@ -145,7 +145,7 @@ $(document).ready(function () {
             var $dropdown = $toggle.closest("[data-site-dropdown]");
             var isDesktop = window.matchMedia("(min-width: 992px)").matches;
 
-            if (isDesktop) {
+            if (isDesktop && !$dropdown.hasClass("site-navbar-item--apps")) {
                 return;
             }
 
@@ -155,6 +155,13 @@ $(document).ready(function () {
             if (willOpen) {
                 $dropdown.addClass("is-open");
                 $toggle.attr("aria-expanded", "true");
+            }
+        });
+
+        $siteNav.find(".site-navbar-item--apps").on("keydown", function (event) {
+            if (event.key === "Escape" && $(this).hasClass("is-open")) {
+                closeSiteDropdowns();
+                $(this).find("[data-site-dropdown-toggle]").trigger("focus");
             }
         });
 
