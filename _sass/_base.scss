@@ -585,7 +585,7 @@ p {
   padding: 50px 0;
 }
 
-#casos-de-exito-listado .case-story-link {
+#casos-de-exito-listado:not(.case-catalog) .case-story-link {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -604,14 +604,14 @@ p {
   transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
 }
 
-#casos-de-exito-listado .case-story-link::after {
+#casos-de-exito-listado:not(.case-catalog) .case-story-link::after {
   content: "\2192";
   font-size: 1rem;
   line-height: 1;
 }
 
-#casos-de-exito-listado .case-story-link:hover,
-#casos-de-exito-listado .case-story-link:focus {
+#casos-de-exito-listado:not(.case-catalog) .case-story-link:hover,
+#casos-de-exito-listado:not(.case-catalog) .case-story-link:focus {
   border-color: rgba(255, 130, 0, 0.35);
   background: #fff8f1;
   color: #1f2937;
@@ -619,7 +619,7 @@ p {
   transform: translateY(-1px);
 }
 
-#casos-de-exito-listado img {
+#casos-de-exito-listado:not(.case-catalog) img {
   display: block;
   border-radius: 24px;
   overflow: hidden;
