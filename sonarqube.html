@@ -4,7 +4,7 @@ title: SonarQube Server licencias, servicios y soporte en España
 description: Adquiere licencias y servicios de SonarQube Server con excentia. Garantiza calidad, seguridad y eficiencia en tu código
 ---
 
-<section id="producto-cabecera" class="text-center bg-white">
+<section id="producto-cabecera" class="section-frame text-center bg-white">
   <div class="container">
     <div class="row title">
     <img src="/img/sonarsource-products/logo-sonarqube-serve.png" height="100px" alt="Logo SonarQube server">
@@ -135,7 +135,7 @@ description: Adquiere licencias y servicios de SonarQube Server con excentia. Ga
     </div>
 </section>
 
-<section id="sonarsource-partner" class="producto-detalle text-center text-center" style="background-color:#f0f0f0; padding: 50px;">
+<section id="sonarsource-partner" class="section-frame producto-detalle text-center text-center" style="background-color:#f0f0f0; padding: 50px;">
   <div class="container">
     <div class="row">
       <div class="col-md-5">
@@ -230,7 +230,7 @@ description: Adquiere licencias y servicios de SonarQube Server con excentia. Ga
 </section>
 
 
-<section id="banner" class="producto-detalle text-center" style="background-color: #ffffff; padding:50px 0">
+<section id="banner" class="section-frame producto-detalle text-center" style="background-color: #ffffff; padding:50px 0">
   <div class="container">
     <div class="row title;">
         <h2>Analiza 30 lenguajes de programación </h2>
@@ -243,7 +243,7 @@ description: Adquiere licencias y servicios de SonarQube Server con excentia. Ga
   </div>
 </section>
 
-<section id="sonarqube-plugins" class="bg-primary text-center" style="padding-top: 50px">
+<section id="sonarqube-plugins" class="section-frame bg-primary text-center" style="padding-top: 50px">
   <div class="container">
     <div class="row title">
       <div class="col-md-10 col-md-offset-1">
@@ -315,7 +315,7 @@ description: Adquiere licencias y servicios de SonarQube Server con excentia. Ga
   </div>
 </section>
 
-<section id="banner-promotion" class="producto-detalle text-center text-center" style="background-color:#290042; padding: 50px;">
+<section id="banner-promotion" class="section-frame producto-detalle text-center text-center" style="background-color:#290042; padding: 50px;">
   <div class="container">
     <div class="row">
 
@@ -333,7 +333,7 @@ description: Adquiere licencias y servicios de SonarQube Server con excentia. Ga
   </div>
 </section>
 
-<section id="ediciones-sonarsource" class=" text-center" style="padding: 50px 0; background-color:#f0f0f0;">
+<section id="ediciones-sonarsource" class="section-frame text-center" style="padding: 50px 0; background-color:#f0f0f0;">
   <div class="container">
     <div class="row title">
       <div class="col-md-10 col-md-offset-1">
@@ -416,7 +416,42 @@ description: Adquiere licencias y servicios de SonarQube Server con excentia. Ga
   </div>
 </section>
 
-<section id="servicios-sonarsource" class="features text-center" style="padding: 80px 0;">
+<section class="section-frame case-section case-related" aria-labelledby="casos-sonarqube-server">
+  <div class="container">
+    <h2 id="casos-sonarqube-server">Casos de éxito con SonarQube Server</h2>
+    <div class="case-catalog__grid">
+      <article class="case-card">
+        <div class="case-related__media">
+          <img class="case-client-logo" src="/img/customers/logo-consum.png" alt="" loading="lazy">
+        </div>
+        <div class="case-card__copy">
+          <h3>CONSUM: Quality Gates con SonarQube Server en el flujo de CI/CD</h3>
+          <a class="btn btn-warning" href="/consum-sonarqube-inspeccion-continua" aria-label="Saber más sobre el caso de CONSUM">Saber más</a>
+        </div>
+      </article>
+      <article class="case-card">
+        <div class="case-related__media">
+          <img class="case-client-logo" src="/img/casos-exito/logo-edicom-ca.png" alt="" loading="lazy">
+        </div>
+        <div class="case-card__copy">
+          <h3>EDICOM: análisis continuo y auditoría con SonarQube</h3>
+          <a class="btn btn-warning" href="/caso-de-exito-sonarque-edicom" aria-label="Saber más sobre el caso de EDICOM">Saber más</a>
+        </div>
+      </article>
+      <article class="case-card">
+        <div class="case-related__media">
+          <img class="case-client-logo" src="/img/customers/logo-damm-proyecto.png" alt="" loading="lazy">
+        </div>
+        <div class="case-card__copy">
+          <h3>Damm: inspección continua con SonarQube y Atlassian</h3>
+          <a class="btn btn-warning" href="/inspeccion-continua-sonarqube-damm" aria-label="Saber más sobre el caso de Damm">Saber más</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq-sonarqube" class="section-frame bg-white text-center" style="padding: 80px 0;">
   <div class="container">
     <div class="row title;">
       <h2>Preguntas frecuentas (FAQ)</h2>
@@ -434,37 +469,7 @@ description: Adquiere licencias y servicios de SonarQube Server con excentia. Ga
 </div>
 </section>
 
-<section id="atlassian-articles" class="container text-align-center">
- <h2 class="text-center">Últimos artículos sobre Atlassian</h2>
- <br>
-    <p class="header-text">Aquí encontrarás las últimas noticias y guías sobre SonarQube y el ecosistema de Sonar</p>
-  <div class="row">
-    {% assign sonarqube_posts = site.posts | sort: "date" | reverse %}
-    {% assign count = 0 %}
-    {% for post in sonarqube_posts %}
-      {% if post.categories contains "sonarqube" %}
-        <div class="col-sm-4">
-          <div class="thumbnail">
-            <img src="{{ site.baseurl }}{{ post.cover }}" alt="{{ post.title }}" style="height:200px; object-fit:cover; width:100%;">
-              <div class="caption">
-                <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
-                <p>{{ post.excerpt | strip_html | truncate: 100 }}</p>
-                <p><small>Publicado el {{ post.date | date: "%d %b %Y" }}</small></p>
-                <a href="{{ post.url }}" class="btn btn-primary btn-sm">Leer más</a>
-              </div>
-          </div>
-        </div>
-        {% assign count = count | plus: 1 %}
-        {% if count == 3 %}
-          {% break %}
-        {% endif %}
-      {% endif %}
-    {% endfor %}
-  </div>
-</section>
-
-
-<section id="sonarqube-solicitud" class="site-contact-section text-center">
+<section id="sonarqube-solicitud" class="section-frame site-contact-section bg-white text-center">
   <div class="container">
     <div class="row">
       <div class="col-md-8 col-md-offset-2 site-contact-column">
