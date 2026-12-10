@@ -8,6 +8,7 @@ categories:
 
 - atlassian
 - noticias
+- eventos
 
 
 cover: /img/posts/2026-10-10-excentia-en-el-vlc-testing-2026.png

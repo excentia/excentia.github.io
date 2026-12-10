@@ -10,6 +10,7 @@ categories:
 - sonar
 - devops
 - opinion
+- eventos
 
 cover: /img/posts/2026-11-30-reflexiones-impacto-IA.png
 
