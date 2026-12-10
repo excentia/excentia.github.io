@@ -6,10 +6,8 @@ date: '2026-12-10T08:00:00Z'
 author: Belén Casanovas
 categories:
 
-- atlassian
-- sonar
-- devops
-- opinion
+  - atlassian
+  - noticias
 
 cover: /img/posts/2026-12-10-loom-record-for-agent.png
 
