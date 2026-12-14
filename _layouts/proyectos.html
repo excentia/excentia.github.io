@@ -6,14 +6,9 @@
 <body id="page-top">
   {% include nav.html %}
 
-    <section id="legal" class="download text-center bg-white" style="padding-top: 90px; padding-bottom: 20px;">
+  <section id="legal" class="case-hero case-hero--project">
     <div class="container">
-        <div class="row">
-            <div class="col-md-8 offset-md-2">
-                <h1 class="section-heading"> {{page.title }} </h1>
-                <hr class="light">
-            </div>
-        </div>
+      <h1>{{ page.hero_title | default: page.title }}</h1>
     </div>
   </section>
   
