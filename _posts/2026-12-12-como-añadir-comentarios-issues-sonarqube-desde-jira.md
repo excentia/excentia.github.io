@@ -30,8 +30,6 @@ Si todavía no has conectado ambas herramientas, puedes consultar nuestra [docum
 
 <h2>Cómo configurar los comentarios automáticos de SonarQube desde Jira</h2>
 
-Para activar esta opción, sigue estos pasos:
-
 Para activar los comentarios automáticos en SonarQube desde Jira, sigue estos pasos:
 
 1. Accede a **'Space Settings'** del proyecto de Jira donde tengas configurado el conector y dirígete a **'APP' > 'SonarQube'**.
@@ -46,21 +44,20 @@ Una vez habilitada esta opción, cada vez que crees una tarea en Jira desde el c
 
 <h2>¿Quién aparece como autor del comentario automático en SonarQube?</h2>
 
-Los comentarios se generan **utilizando el token de SonarQube** configurado en SonarQube Connector for Jira. Por tanto, el **autor del comentario en SonarQube** será el propietario de dicho token.
+Los comentarios **se generan utilizando el token de SonarQube** configurado en SonarQube Connector for Jira. Por tanto, el comentario en SonarQube aparecerá **bajo el nombre del propietario de dicho token**.
 
 <h2>¿Qué ventajas tiene automatizar los comentarios entre SonarQube y Jira?</h2>
 
 Si tu equipo utiliza **SonarQube para analizar el código** y Jira para gestionar las tareas de desarrollo, esta opción te permitirá:
 
 - Mejorar la trazabilidad de las issues entre SonarQube y Jira.
-- Evitar la introducción manual de comentarios.
 - Facilitar la colaboración entre los usuarios de ambas herramientas.
 - Dejar constancia en SonarQube de las tareas creadas en Jira.
 - Integrar la gestión de la calidad y seguridad del código en los procesos de desarrollo.
 
 <h2>¿Cómo ampliar las posibilidades de integración nativa entre SonarQube y Jira?</h2>
 
-La **integración entre SonarQube y Jira nativa** permite incorporar la calidad y seguridad del código al flujo de trabajo de los equipos de desarrollo. Con **SonarQube Connector for Jira, puedes ampliar** las posibilidades de esta integración y trabajar con los resultados de los análisis de código sin salir de Jira.
+La **integración nativa entre SonarQube y Jira** permite incorporar la calidad y seguridad del código al flujo de trabajo de los equipos de desarrollo. Con **SonarQube Connector for Jira, puedes ampliar** las posibilidades de esta integración y trabajar con los resultados de los análisis de código sin salir de Jira.
 
 Además de **generar comentarios automáticos** en las issues de SonarQube, nuestra aplicación te permite:
 
