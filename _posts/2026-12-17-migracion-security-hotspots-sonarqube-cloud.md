@@ -9,7 +9,7 @@ categories:
 - sonarqube
 - calidad
 - devops
-- noticia
+- noticias
 
 
 cover: /img/posts/2026-12-17-migracion-security-hotspots-sonarqube-cloud.png
@@ -22,7 +22,7 @@ Como parte de este proceso, las reglas de seguridad que anteriormente generaban 
 
 Este cambio, cuyo despliegue comenzó el 16 de diciembre de 2026, también puede afectar al resultado de los Quality Gates de nuestros proyectos.
 
-<h2>Qué son los Security Hotspots en SonarQube Cloud?</h2>
+<h2>¿Qué son los Security Hotspots en SonarQube Cloud?</h2>
 
 Los **Security Hotspots identifican fragmentos de código sensibles desde el punto de vista de la seguridad que requieren una revisión manual** por parte del desarrollador.
 
